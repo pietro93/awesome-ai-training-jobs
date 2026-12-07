@@ -54,7 +54,7 @@ The main platforms hiring AI trainers. Each entry links to an in-depth review wi
 | <img src="https://aitrainer.work/img/platforms/alignerr.webp" width="16" height="16"> [Alignerr](https://app.alignerr.com/signin?referral-code=0a69ca7a-14e5-4214-897c-928da4c6bc2f) | Expert RLHF roles | $20–$200/hr | [Review](https://aitrainer.work/guides/alignerr-review) |
 | <img src="https://aitrainer.work/img/platforms/rex.webp" width="16" height="16"> [Rex](https://www.rex.zone/open-opportunities/69796bdb1f39a567aaad07fa?inviteCode=NjljMGNmNmNiYmVkODEzOGE4MDY1MjU2) | Coding, design, finance | $30–$120/hr | — |
 | <img src="https://aitrainer.work/img/platforms/vetto.webp" width="16" height="16"> [Vetto](https://work.vetto.ai/opportunities/0e030c05-8c5f-459a-a217-a347c1a380fa?referral=JetA0GdS) | Law, healthcare, finance | $20–$100/hr | — |
-| <img src="https://aitrainer.work/img/platforms/ethos.webp" width="16" height="16"> [Ethos](https://agent.askethos.com/refer/i1dttm6uohw8) | Business expertise | $25–$80/hr | [Review](https://aitrainer.work/guides/ethos-expert-network-review) |
+| <img src="https://aitrainer.work/img/platforms/ethos.webp" width="16" height="16"> [Ethos](https://app.begun.com/refer/i1dttm6uohw8) | Business expertise | $25–$80/hr | [Review](https://aitrainer.work/guides/ethos-expert-network-review) |
 | <img src="https://aitrainer.work/img/platforms/mindrift.webp" width="16" height="16"> [Mindrift](https://apply.workable.com/toloka-ai/j/29E03C461E/) | Creative writing, NLP | $10–$40/hr | — |
 
 → [Compare all platforms side-by-side](https://aitrainer.work/platforms)
