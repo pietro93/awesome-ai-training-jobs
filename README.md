@@ -86,7 +86,7 @@ Essential reading before you apply.
 
 - [What are AI training jobs? (Beginner guide)](https://aitrainer.work/guides/what-is-ai-training-beginner-guide) — what the work involves, who qualifies, what to expect
 - [How to find AI training jobs](https://aitrainer.work/guides/how-to-find-ai-training-jobs) — platform selection strategy, where to start
-- [How to make money training AI](https://aitrainer.work/guides/how-to-make-money-training-ai) — income strategies, stacking platforms
+- [How to make money training AI](https://aitrainer.work/guides/how-to-become-ai-trainer-steps) — income strategies, stacking platforms
 - [Is AI training legit or a scam?](https://aitrainer.work/guides/is-ai-training-legit-scam-guide) — how to identify real opportunities
 - [Running AI training full-time on multiple platforms](https://aitrainer.work/guides/full-time-ai-training-multiple-platforms) — maximizing income across platforms
 - [What are rubrics in AI training?](https://aitrainer.work/guides/what-are-rubrics-ai-training) — understanding evaluation criteria
@@ -112,7 +112,7 @@ Deep dives into the most popular platforms.
 - [Alignerr review](https://aitrainer.work/guides/alignerr-review) — pay, projects, and platform experience
 - [Alignerr AI interview guide](https://aitrainer.work/guides/alignerr-ai-interview-guide)
 - [How to get projects on Alignerr](https://aitrainer.work/guides/how-to-get-projects-on-alignerr)
-- [Active Alignerr projects](https://aitrainer.work/guides/alignerr-active-projects-march-2026) — current open work
+- [Alignerr projects (May 2026)](https://aitrainer.work/guides/alignerr-active-projects-may-2026) — named projects and what they asked for
 
 ### Turing
 - [Turing AI training review](https://aitrainer.work/guides/turing-ai-training-review)
