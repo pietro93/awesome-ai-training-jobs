@@ -17,6 +17,8 @@ AI training jobs (also called RLHF, data labeling, or AI feedback roles) are rem
 - [What Are AI Training Jobs?](#what-are-ai-training-jobs)
 - [Platforms](#platforms)
 - [Jobs by Expertise](#jobs-by-expertise)
+- [Jobs by Country](#jobs-by-country)
+- [Jobs by Language](#jobs-by-language)
 - [Getting Started Guides](#getting-started-guides)
 - [Platform-Specific Guides](#platform-specific-guides)
 - [By Domain / Specialty](#by-domain--specialty)
@@ -65,8 +67,9 @@ The main platforms hiring AI trainers. Each entry links to an in-depth review wi
 
 Browse open roles by your background. All links go to live, weekly-updated job listings.
 
-- [💻 Coding & Software Engineering](https://aitrainer.work/jobs/coding) — Python, JS, Rust, C++, backend, ML engineering
-- [📊 Data Science & Math](https://aitrainer.work/jobs/stem) — statisticians, data analysts, quants
+- [💻 Coding & Software Engineering](https://aitrainer.work/jobs/software-engineering) — Python, JS, Rust, C++, backend, ML engineering
+- [📊 Data Science](https://aitrainer.work/jobs/data-science) — data scientists, data analysts
+- [➗ Mathematics](https://aitrainer.work/jobs/math) — mathematicians, statisticians, quants
 - [🧬 STEM & Science](https://aitrainer.work/jobs/stem) — biology, chemistry, physics, research
 - [🏥 Healthcare & Medical](https://aitrainer.work/jobs/healthcare) — physicians, nurses, therapists, pharmacists
 - [💰 Finance & Economics](https://aitrainer.work/jobs/finance) — analysts, accountants, economists
@@ -77,6 +80,44 @@ Browse open roles by your background. All links go to live, weekly-updated job l
 - [⭐ Generalist (No Specialization)](https://aitrainer.work/jobs/generalist) — open to all backgrounds
 - [🎓 Entry-Level](https://aitrainer.work/jobs/entry-level) — no experience required
 - [💎 High-Pay ($100+/hr)](https://aitrainer.work/jobs/high-pay) — elite expert roles
+
+---
+
+## Jobs by Country
+
+Roles you can apply for from each country, including the ones open worldwide.
+
+- [Croatia](https://aitrainer.work/jobs/croatia)
+- [Greece](https://aitrainer.work/jobs/greece)
+- [Hungary](https://aitrainer.work/jobs/hungary)
+- [Indonesia](https://aitrainer.work/jobs/indonesia)
+- [Israel](https://aitrainer.work/jobs/israel)
+- [New Zealand](https://aitrainer.work/jobs/new-zealand)
+- [South Africa](https://aitrainer.work/jobs/south-africa)
+- [Sweden](https://aitrainer.work/jobs/sweden)
+- [Thailand](https://aitrainer.work/jobs/thailand)
+- [Turkey](https://aitrainer.work/jobs/turkey)
+
+→ [All countries](https://aitrainer.work/jobs/countries)
+
+---
+
+## Jobs by Language
+
+Roles that ask for each language.
+
+- [Bulgarian](https://aitrainer.work/jobs/bulgarian)
+- [Croatian](https://aitrainer.work/jobs/croatian)
+- [Czech](https://aitrainer.work/jobs/czech)
+- [Hungarian](https://aitrainer.work/jobs/hungarian)
+- [Malayalam](https://aitrainer.work/jobs/malayalam)
+- [Punjabi](https://aitrainer.work/jobs/punjabi)
+- [Romanian](https://aitrainer.work/jobs/romanian)
+- [Slovak](https://aitrainer.work/jobs/slovak)
+- [Tagalog](https://aitrainer.work/jobs/tagalog)
+- [Urdu](https://aitrainer.work/jobs/urdu)
+
+→ [All languages](https://aitrainer.work/jobs/languages)
 
 ---
 
@@ -144,7 +185,7 @@ Guides for specific professional backgrounds.
 
 ## Tools & Resources
 
-- [aitrainer.work](https://aitrainer.work) — full job board: 1,300+ active jobs, filters by domain, pay, platform
+- [aitrainer.work](https://aitrainer.work) — every open role, with filters by field, pay and platform
 - [Platform comparison tool](https://aitrainer.work/platforms) — side-by-side pay rates, requirements, and reviews
 - [AI Trainer Academy](https://aitrainer.work/academy) — free RLHF fundamentals course with certificate
 - [AI training task examples & walkthrough](https://aitrainer.work/guides/ai-training-task-examples-and-walkthrough) — what tasks actually look like
