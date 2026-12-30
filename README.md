@@ -196,6 +196,7 @@ Guides for specific professional backgrounds.
 
 - [aitrainer.work community resources](https://aitrainer.work/resources)
 - Open an [issue](../../issues) to suggest a platform, guide, or resource
+- [High-Paying Remote Jobs · HumanInput](https://discord.gg/gpUFE98Bvp) - Free, curated remote AI-training and expert roles from Mercor, Turing, micro1 and others, with country channels, daily job drops, and no fees.
 
 ---
 
